@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.oerdemozcetin_maker.twa",
+        "sha256_cert_fingerprints": ["B5:7F:C1:24:A2:2D:C0:46:2C:1A:E9:FA:05:4B:64:EF:4C:30:55:3A:B8:21:01:63:CB:87:54:74:81:31:C4:70"]
+      }
+    }]
